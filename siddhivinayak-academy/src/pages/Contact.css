@@ -1,0 +1,167 @@
+/* =========================
+   CONTACT PAGE – MOBILE FIRST
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.contact-page {
+  width: 100%;
+  background: #f4f6fb;
+  color: #222;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.contact-hero {
+  height: 45vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.contact-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.contact-hero h1,
+.contact-hero p {
+  position: relative;
+  z-index: 1;
+  animation: fadeUp 0.9s ease forwards;
+}
+
+.contact-hero h1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.contact-hero p {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* =========================
+   QUICK CONTACT CARDS
+========================= */
+.contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  padding: 20px;
+  margin-top: -50px;
+}
+
+.action-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px 12px;
+  text-align: center;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  animation: scaleFade 0.8s ease forwards;
+}
+
+.action-card img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+.action-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.action-card p {
+  font-size: 12px;
+  margin-top: 4px;
+  color: #555;
+}
+
+.action-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   OFFICE INFO
+========================= */
+.contact-info {
+  background: #ffffff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeUp 1s ease forwards;
+}
+
+.contact-info h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.contact-info p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleFade {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   DESKTOP IMPROVEMENTS
+========================= */
+@media (min-width: 768px) {
+  .contact-hero {
+    height: 55vh;
+    padding: 40px;
+  }
+
+  .contact-hero h1 {
+    font-size: 36px;
+  }
+
+  .contact-actions {
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: -70px;
+  }
+}

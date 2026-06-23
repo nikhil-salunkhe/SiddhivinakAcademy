@@ -1,0 +1,61 @@
+/* ==============================
+   GLOBAL APP FIX (VERY IMPORTANT)
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ROOT MUST BE FULL WIDTH */
+#root {
+  width: 100%;
+  max-width: 100%;     /* REMOVE 1280px LIMIT */
+  margin: 0;           /* REMOVE CENTERING */
+  padding: 0;          /* REMOVE GLOBAL PADDING */
+  text-align: left;    /* DO NOT FORCE CENTER */
+}
+
+/* ==============================
+   OPTIONAL: LOGO (SAFE)
+============================== */
+
+.logo {
+  height: 5rem;
+  padding: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* REMOVE ALL SHADOW FILTERS */
+.logo:hover,
+.logo.react:hover {
+  filter: none;
+}
+
+/* ==============================
+   CARD (OPTIONAL COMPONENT)
+============================== */
+.card {
+  padding: 1rem;
+}
+
+/* ==============================
+   TEXT HELPERS
+============================== */
+.read-the-docs {
+  color: #666;
+  font-size: 0.9rem;
+}

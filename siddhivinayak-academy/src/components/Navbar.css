@@ -1,0 +1,64 @@
+.navbar {
+    background: #0b3c5d;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .h2{
+    color: #edeff1;
+  }
+  
+  .nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo-section img {
+    width: 50px;
+  }
+  
+  .logo-section h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+  
+  .logo-section span {
+    font-size: 12px;
+    color: #dcdcdc;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  nav a:hover {
+    color: #ffd700;
+  }
+  
+  .admission-btn a {
+    background: #ffd700;
+    color: #000;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+  }
+  
